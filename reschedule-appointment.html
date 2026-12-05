@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reschedule Appointment - PrimeHealth Clinic</title>
+  <link rel="stylesheet" href="reschedule-appointment.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>PrimeHealth Clinic</h1>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="patient-dashboard.html">Patient Dashboard</a></li>
+        <li><a href="home.html">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Reschedule Appointment</h2>
+    <p>Update the date and time of an existing appointment[cite: 22].</p>
+    <p class="top-action"><a href="available-slots.html">View Available Slots</a>[cite: 22]</p>
+
+    <section class="form-card" aria-label="Reschedule Appointment Form">
+      <h3>New Appointment Time</h3>
+      <form action="reschedule-appointment.html" method="post">
+        <p>
+          <label for="old_id">Appointment ID</label>
+          <input type="number" id="old_id" name="old_id" required>
+        </p>
+        <p>
+          <label for="new_date">New Date</label>
+          <input type="date" id="new_date" name="new_date" required>
+        </p>
+        <p>
+          <label for="new_time">New Time</label>
+          <input type="time" id="new_time" name="new_time" required>
+        </p>
+        <p><button type="submit">Reschedule Appointment</button></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>PrimeHealth Clinic &copy; 2026 — Clinic Appointment Booking System</p>
+  </footer>
+</body>
+</html>

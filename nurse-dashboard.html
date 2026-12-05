@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nurse Dashboard - PrimeHealth Clinic</title>
+  <link rel="stylesheet" href="nurse-dashboard.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>PrimeHealth Clinic</h1>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="home.html">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Nurse Dashboard</h2>
+    <p>View patient statuses and notify the doctor about patient updates.</p>
+
+    <div class="nurse-grid">
+      <section class="nurse-card" aria-label="Notify Doctor About Patient Status">
+        <h3>Notify Doctor About Patient Status</h3>
+        <form action="nurse-dashboard.html" method="post">
+          <p>
+            <label for="n_patient_id">Patient ID</label>
+            <input type="number" id="n_patient_id" name="n_patient_id" required>
+          </p>
+          <p>
+            <label for="n_doctor">Doctor Name</label>
+            <input type="text" id="n_doctor" name="n_doctor" required>
+          </p>
+          <p>
+            <label for="n_message">Message</label>
+            <input type="text" id="n_message" name="n_message" required>
+          </p>
+          <p><button type="submit">Notify Doctor</button></p>
+        </form>
+      </section>
+
+      <section class="nurse-card" aria-label="View Patient Status">
+        <h3>View Patient Status</h3>
+        <form action="nurse-dashboard.html" method="get">
+          <p>
+            <label for="patient_id">Patient ID</label>
+            <input type="number" id="patient_id" name="patient_id">
+          </p>
+          <p><button type="submit">View Patient Status</button></p>
+        </form>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Patient ID</th>
+              <th>Patient Name</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>201</td>
+              <td>Salma Hassan</td>
+              <td>Checked In</td>
+            </tr>
+            <tr>
+              <td>202</td>
+              <td>Youssef Adel</td>
+              <td>In Consultation</td>
+            </tr>
+            <tr>
+              <td>203</td>
+              <td>Mona Ibrahim</td>
+              <td>Completed</td>
+            </tr>
+            <tr>
+              <td>204</td>
+              <td>Mahmoud Samir</td>
+              <td>Follow-Up Required</td>
+            </tr>
+            <tr>
+              <td>205</td>
+              <td>Hana Kamal</td>
+              <td>Waiting</td>
+            </tr>
+            <tr>
+              <td>206</td>
+              <td>Ziad Sherif</td>
+              <td>Checked In</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>PrimeHealth Clinic &copy; 2026 — Clinic Appointment Booking System</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cancel Appointment - PrimeHealth Clinic</title>
+  <link rel="stylesheet" href="cancel-appointment.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>PrimeHealth Clinic</h1>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="patient-dashboard.html">Patient Dashboard</a></li>
+        <li><a href="home.html">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Cancel Appointment</h2>
+    <p>Cancel a scheduled appointment by its ID or proceed to a refund.</p>
+
+    <section class="form-card" aria-label="Cancel Appointment Form">
+      <h3>Cancel Request</h3>
+      <form action="cancel-appointment.html" method="post">
+        <p>
+          <label for="cancel_id">Appointment ID</label>
+          <input type="number" id="cancel_id" name="cancel_id" required>
+        </p>
+        <p><button type="submit" class="btn-secondary">Cancel Appointment</button></p>
+      </form>
+    </section>
+
+    <div class="refund-link">
+      <a href="refund.html">Request Refund</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>PrimeHealth Clinic &copy; 2026 — Clinic Appointment Booking System</p>
+  </footer>
+</body>
+</html>

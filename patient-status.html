@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patient Status - PrimeHealth Clinic</title>
+  <link rel="stylesheet" href="patient-status.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>PrimeHealth Clinic</h1>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="home.html">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Patient Status</h2>
+    <p>View patient statuses and update visit status as a doctor.</p>
+
+    <div class="status-grid">
+      <section class="status-card" aria-label="View Patient Status">
+        <h3>View Patient Status</h3>
+        <form action="patient-status.html" method="get">
+          <p>
+            <label for="patient_id">Patient ID</label>
+            <input type="number" id="patient_id" name="patient_id">
+          </p>
+          <p><button type="submit">View Patient Status</button></p>
+        </form>
+      </section>
+
+      <section class="status-card" aria-label="Update Patient Status">
+        <h3>Update Patient Status (Doctor)</h3>
+        <form action="patient-status.html" method="post">
+          <p>
+            <label for="u_patient_id">Patient ID</label>
+            <input type="number" id="u_patient_id" name="u_patient_id">
+          </p>
+          <p>
+            <label for="u_status">Status</label>
+            <input type="text" id="u_status" name="u_status">
+          </p>
+          <p><button type="submit">Update Patient Status</button></p>
+        </form>
+      </section>
+    </div>
+
+    <section class="table-section" aria-label="Patient Status Records">
+      <h3>Patient Status Records</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Patient ID</th>
+            <th>Patient Name</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>201</td>
+            <td>Salma Hassan</td>
+            <td>Checked In</td>
+          </tr>
+          <tr>
+            <td>202</td>
+            <td>Youssef Adel</td>
+            <td>In Consultation</td>
+          </tr>
+          <tr>
+            <td>203</td>
+            <td>Mona Ibrahim</td>
+            <td>Completed</td>
+          </tr>
+          <tr>
+            <td>204</td>
+            <td>Mahmoud Samir</td>
+            <td>Follow-Up Required</td>
+          </tr>
+          <tr>
+            <td>205</td>
+            <td>Hana Kamal</td>
+            <td>Waiting</td>
+          </tr>
+          <tr>
+            <td>206</td>
+            <td>Ziad Sherif</td>
+            <td>Checked In</td>
+          </tr>
+          <tr>
+            <td>207</td>
+            <td>Nourhan Ashraf</td>
+            <td>Completed</td>
+          </tr>
+          <tr>
+            <td>208</td>
+            <td>Ali Magdy</td>
+            <td>In Consultation</td>
+          </tr>
+          <tr>
+            <td>209</td>
+            <td>Dina Wael</td>
+            <td>Waiting</td>
+          </tr>
+          <tr>
+            <td>210</td>
+            <td>Kareem Hany</td>
+            <td>Follow-Up Required</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>PrimeHealth Clinic &copy; 2026 — Clinic Appointment Booking System</p>
+  </footer>
+</body>
+</html>

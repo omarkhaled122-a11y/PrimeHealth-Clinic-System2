@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generate Report - PrimeHealth Clinic</title>
+  <link rel="stylesheet" href="generate-report.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>PrimeHealth Clinic</h1>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="home.html">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Generate Report</h2>
+    <p>Select a report type and time period to view clinic performance and summary records.</p>
+
+    <section class="report-card" aria-label="Report Generator Form">
+      <h3>Report Parameters</h3>
+      <form action="generate-report.html" method="get">
+        <p>
+          <label for="report_type">Report Type</label>
+          <select id="report_type" name="report_type">
+            <option>Appointments Summary</option>
+            <option>Payments &amp; Refunds</option>
+            <option>Doctors &amp; Staff Activity</option>
+          </select>
+        </p>
+        <p>
+          <label for="report_period">Period</label>
+          <input type="text" id="report_period" name="report_period" required>
+        </p>
+        <p><button type="submit">Generate Report</button></p>
+      </form>
+    </section>
+
+    <section class="table-section" aria-label="Generated Report Summary">
+      <h3>Report Summary</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Department</th>
+            <th>Total Appointments</th>
+            <th>Completed</th>
+            <th>Cancelled / Refunded</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Cardiology</td>
+            <td>42</td>
+            <td>38</td>
+            <td>4</td>
+          </tr>
+          <tr>
+            <td>Dermatology</td>
+            <td>35</td>
+            <td>31</td>
+            <td>4</td>
+          </tr>
+          <tr>
+            <td>Pediatrics</td>
+            <td>48</td>
+            <td>45</td>
+            <td>3</td>
+          </tr>
+          <tr>
+            <td>Orthopedics</td>
+            <td>29</td>
+            <td>26</td>
+            <td>3</td>
+          </tr>
+          <tr>
+            <td>Internal Medicine</td>
+            <td>54</td>
+            <td>50</td>
+            <td>4</td>
+          </tr>
+          <tr>
+            <td>ENT</td>
+            <td>24</td>
+            <td>22</td>
+            <td>2</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>PrimeHealth Clinic &copy; 2026 — Clinic Appointment Booking System</p>
+  </footer>
+</body>
+</html>

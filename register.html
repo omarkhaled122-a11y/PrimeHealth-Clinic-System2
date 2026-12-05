@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register - PrimeHealth Clinic</title>
+  <link rel="stylesheet" href="register.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>PrimeHealth Clinic</h1>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Register</h2>
+    <p>Create a patient account to book and manage appointments.</p>
+
+    <form action="login.html" method="post">
+      <fieldset>
+        <legend>Register</legend>
+        <p><label for="name">Name</label> <input type="text" id="name" name="name" required></p>
+        <p><label for="phone">Phone</label> <input type="tel" id="phone" name="phone" required></p>
+        <p><label for="gender">Gender</label> <select id="gender" name="gender"><option>Male</option><option>Female</option></select></p>
+        <p><label for="email">Email</label> <input type="email" id="email" name="email" required></p>
+        <p><label for="dob">Date of Birth</label> <input type="date" id="dob" name="dob" required></p>
+        <p><label for="password">Password</label> <input type="password" id="password" name="password" required></p>
+        <p><button type="submit">Register</button></p>
+      </fieldset>
+    </form>
+  </main>
+
+  <footer>
+    <p>PrimeHealth Clinic &copy; 2026 — Clinic Appointment Booking System</p>
+  </footer>
+</body>
+</html>

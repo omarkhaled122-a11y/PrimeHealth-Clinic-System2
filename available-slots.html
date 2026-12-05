@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>View Available Slots - PrimeHealth Clinic</title>
+  <link rel="stylesheet" href="available-slots.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>PrimeHealth Clinic</h1>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="home.html">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>View Available Slots</h2>
+    <p>Check open appointment days and times by doctor and day.</p>
+
+    <form action="available-slots.html" method="get">
+      <p>
+        <label for="day">Day</label>
+        <input type="text" id="day" name="day">
+      </p>
+      <p><button type="submit">View Available Slots</button></p>
+    </form>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Day</th>
+          <th>Time</th>
+          <th>Availability</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Saturday</td>
+          <td>10:00 AM</td>
+          <td>Available</td>
+        </tr>
+        <tr>
+          <td>Saturday</td>
+          <td>12:00 PM</td>
+          <td>Available</td>
+        </tr>
+        <tr>
+          <td>Sunday</td>
+          <td>11:00 AM</td>
+          <td>Available</td>
+        </tr>
+        <tr>
+          <td>Sunday</td>
+          <td>02:00 PM</td>
+          <td>Available</td>
+        </tr>
+        <tr>
+          <td>Monday</td>
+          <td>09:30 AM</td>
+          <td>Available</td>
+        </tr>
+        <tr>
+          <td>Monday</td>
+          <td>01:30 PM</td>
+          <td>Available</td>
+        </tr>
+        <tr>
+          <td>Tuesday</td>
+          <td>10:30 AM</td>
+          <td>Available</td>
+        </tr>
+        <tr>
+          <td>Wednesday</td>
+          <td>12:30 PM</td>
+          <td>Available</td>
+        </tr>
+        <tr>
+          <td>Thursday</td>
+          <td>11:00 AM</td>
+          <td>Available</td>
+        </tr>
+        <tr>
+          <td>Thursday</td>
+          <td>03:00 PM</td>
+          <td>Available</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="bottom-action">
+      <a href="book-appointment.html">Book Appointment</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>PrimeHealth Clinic &copy; 2026 — Clinic Appointment Booking System</p>
+  </footer>
+</body>
+</html>

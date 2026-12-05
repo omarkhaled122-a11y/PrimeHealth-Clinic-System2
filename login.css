@@ -1,0 +1,210 @@
+:root {
+  --bg-page: #f4f8fb;
+  --surface: #ffffff;
+  --primary: #1d6fa5;
+  --primary-dark: #155580;
+  --primary-soft: #e6f2fa;
+  --text-main: #1b2a38;
+  --text-muted: #526575;
+  --border: #d7e4ee;
+  --radius: 14px;
+  --shadow: 0 8px 24px rgba(29, 111, 165, 0.09);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  line-height: 1.65;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+header {
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 16px 36px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+header h1 {
+  font-size: 1.5rem;
+  color: var(--primary-dark);
+  font-weight: 700;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+header nav a {
+  text-decoration: none;
+  color: var(--text-main);
+  font-weight: 600;
+  font-size: 0.98rem;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+header nav a:hover {
+  background-color: var(--primary-soft);
+  color: var(--primary-dark);
+  border-color: var(--border);
+}
+
+/* Main */
+main {
+  width: 100%;
+  max-width: 1240px;
+  margin: 38px auto;
+  padding: 0 24px;
+  flex: 1;
+}
+
+main h2 {
+  font-size: 1.85rem;
+  color: var(--primary-dark);
+  margin-bottom: 20px;
+}
+
+/* صندوق اختيار الدور */
+#login-as-menu {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.login-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+#login-as-menu p strong {
+  color: var(--primary-dark);
+  font-size: 1.2rem;
+}
+
+.login-subtitle {
+  color: var(--text-muted);
+  font-size: 0.98rem;
+}
+
+/* شبكة كروت الأدوار */
+.role-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(205px, 1fr));
+  gap: 22px;
+}
+
+/* كارت الدور */
+.role-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  background-color: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(29, 111, 165, 0.05);
+  transition: transform 0.2s ease-in-out, border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+/* صورة كارت الدور */
+.role-img {
+  width: 100%;
+  height: 185px;
+  object-fit: cover;
+  object-position: center top;
+  border-bottom: 1.5px solid var(--border);
+  content-visibility: auto;
+  transition: transform 0.25s ease;
+}
+
+/* نص كارت الدور */
+.role-name {
+  display: block;
+  width: 100%;
+  text-align: center;
+  padding: 14px 12px;
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--primary-dark);
+  background-color: var(--primary-soft);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.role-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--primary);
+  box-shadow: 0 10px 26px rgba(29, 111, 165, 0.14);
+}
+
+.role-card:hover .role-img {
+  transform: scale(1.03);
+}
+
+.role-card:hover .role-name {
+  background-color: var(--primary);
+  color: #ffffff;
+}
+
+/* Footer */
+footer {
+  background-color: var(--surface);
+  border-top: 1px solid var(--border);
+  text-align: center;
+  padding: 18px 20px;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  margin-top: 28px;
+}
+
+@media (max-width: 760px) {
+  #login-as-menu {
+    padding: 22px;
+  }
+
+  .role-img {
+    height: 160px;
+  }
+}
+
+@media (max-width: 520px) {
+  header {
+    padding: 14px 20px;
+  }
+
+  .role-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+
+  .role-img {
+    height: 135px;
+  }
+}

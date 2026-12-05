@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Clinic Working Hours - PrimeHealth Clinic</title>
+  <link rel="stylesheet" href="working-hours.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>PrimeHealth Clinic</h1>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="home.html">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Manage Clinic Working Hours</h2>
+    <p>Set opening and closing hours for each day of the week across the clinic.</p>
+
+    <section class="hours-card" aria-label="Clinic Working Hours Form">
+      <h3>Set Working Hours</h3>
+      <form action="working-hours.html" method="post">
+        <p>
+          <label for="work_day">Day</label>
+          <select id="work_day" name="work_day">
+            <option>Saturday</option>
+            <option>Sunday</option>
+            <option>Monday</option>
+            <option>Tuesday</option>
+            <option>Wednesday</option>
+            <option>Thursday</option>
+          </select>
+        </p>
+        <p>
+          <label for="open_time">Opening Time</label>
+          <input type="time" id="open_time" name="open_time" required>
+        </p>
+        <p>
+          <label for="close_time">Closing Time</label>
+          <input type="time" id="close_time" name="close_time" required>
+        </p>
+        <p><button type="submit">Save Working Hours</button></p>
+      </form>
+    </section>
+
+    <section class="table-section" aria-label="Clinic Working Hours Schedule">
+      <h3>Weekly Working Hours</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Day</th>
+            <th>Opening Time</th>
+            <th>Closing Time</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Saturday</td>
+            <td>09:00 AM</td>
+            <td>06:00 PM</td>
+            <td>Open</td>
+          </tr>
+          <tr>
+            <td>Sunday</td>
+            <td>09:00 AM</td>
+            <td>06:00 PM</td>
+            <td>Open</td>
+          </tr>
+          <tr>
+            <td>Monday</td>
+            <td>09:00 AM</td>
+            <td>08:00 PM</td>
+            <td>Open</td>
+          </tr>
+          <tr>
+            <td>Tuesday</td>
+            <td>09:00 AM</td>
+            <td>06:00 PM</td>
+            <td>Open</td>
+          </tr>
+          <tr>
+            <td>Wednesday</td>
+            <td>09:00 AM</td>
+            <td>06:00 PM</td>
+            <td>Open</td>
+          </tr>
+          <tr>
+            <td>Thursday</td>
+            <td>10:00 AM</td>
+            <td>04:00 PM</td>
+            <td>Open</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>PrimeHealth Clinic &copy; 2026 — Clinic Appointment Booking System</p>
+  </footer>
+</body>
+</html>

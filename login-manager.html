@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login As Manager - PrimeHealth Clinic</title>
+  <link rel="stylesheet" href="login-manager.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>PrimeHealth Clinic</h1>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Login As: Manager</h2>
+    <form action="manager-dashboard.html" method="post">
+      <fieldset>
+        <legend>Manager Credentials</legend>
+        <p>
+            <label for="manager-login-email">Email</label>
+            <input type="email" id="manager-login-email" name="email" required>
+        </p>
+        <p>
+          <label for="manager-login-password">Password</label>
+          <input type="password" id="manager-login-password" name="password" required>
+        </p>
+        <p><button type="submit">Login</button></p>
+      </fieldset>
+    </form>
+  </main>
+
+  <footer>
+    <p>PrimeHealth Clinic &copy; 2026 — Clinic Appointment Booking System</p>
+  </footer>
+</body>
+</html>

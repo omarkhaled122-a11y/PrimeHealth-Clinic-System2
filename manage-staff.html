@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Staff Account - PrimeHealth Clinic</title>
+  <link rel="stylesheet" href="manage-staff.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>PrimeHealth Clinic</h1>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="home.html">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Manage Staff Account</h2>
+    <p>Create or update nurse and receptionist accounts and monitor account status.</p>
+
+    <section class="staff-card" aria-label="Staff Account Form">
+      <h3>Staff Account Details</h3>
+      <form action="manage-staff.html" method="post">
+        <p>
+          <label for="staff_name">Staff Name</label>
+          <input type="text" id="staff_name" name="staff_name" required>
+        </p>
+        <p>
+          <label for="staff_role">Role</label>
+          <select id="staff_role" name="staff_role">
+            <option>Nurse</option>
+            <option>Receptionist</option>
+            <option>Doctor</option>
+          </select>
+        </p>
+        <p>
+          <label for="staff_status">Account Status</label>
+          <select id="staff_status" name="staff_status">
+            <option>Active</option>
+            <option>Suspended</option>
+          </select>
+        </p>
+        <p><button type="submit">Save Staff Account</button></p>
+      </form>
+    </section>
+
+    <section class="table-section" aria-label="Staff Accounts List">
+      <h3>Staff Accounts</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Staff ID</th>
+            <th>Staff Name</th>
+            <th>Role</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>301</td>
+            <td>Nadia Mahmoud</td>
+            <td>Nurse</td>
+            <td>Active</td>
+          </tr>
+          <tr>
+            <td>302</td>
+            <td>Rania Tarek</td>
+            <td>Receptionist</td>
+            <td>Active</td>
+          </tr>
+          <tr>
+            <td>303</td>
+            <td>Sara Ahmed</td>
+            <td>Doctor</td>
+            <td>Active</td>
+          </tr>
+          <tr>
+            <td>304</td>
+            <td>Mariam Hossam</td>
+            <td>Receptionist</td>
+            <td>Active</td>
+          </tr>
+          <tr>
+            <td>305</td>
+            <td>Fatma El-Sayed</td>
+            <td>Nurse</td>
+            <td>Suspended</td>
+          </tr>
+          <tr>
+            <td>306</td>
+            <td>Omar Khaled</td>
+            <td>Doctor</td>
+            <td>Active</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>PrimeHealth Clinic &copy; 2026 — Clinic Appointment Booking System</p>
+  </footer>
+</body>
+</html>

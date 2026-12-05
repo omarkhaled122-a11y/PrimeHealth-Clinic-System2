@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Appointment - PrimeHealth Clinic</title>
+  <link rel="stylesheet" href="book-appointment.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>PrimeHealth Clinic</h1>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="home.html">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Book Appointment</h2>
+    <p>Check available slots first, submit your booking details, then continue to payment.</p>
+
+    <div class="top-action">
+      <a href="available-slots.html">Check Available Slots First</a>
+    </div>
+
+    <section class="form-card" aria-label="Book Appointment Form">
+      <h3>Appointment Details</h3>
+      <form action="book-appointment.html" method="post">
+        <p>
+          <label for="phone">Patient Phone</label>
+          <input type="tel" id="phone" name="phone" required>
+        </p>
+        <p>
+          <label for="doctor">Doctor Name</label>
+          <input type="text" id="doctor" name="doctor" required>
+        </p>
+        <p>
+          <label for="date">Date</label>
+          <input type="date" id="date" name="date" required>
+        </p>
+        <p>
+          <label for="time">Time</label>
+          <input type="time" id="time" name="time" required>
+        </p>
+        <p><button type="submit">Book Appointment</button></p>
+      </form>
+    </section>
+
+    <div class="bottom-action">
+      <a href="payment.html">Go to Payment</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>PrimeHealth Clinic &copy; 2026 — Clinic Appointment Booking System</p>
+  </footer>
+</body>
+</html>

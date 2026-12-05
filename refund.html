@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Refund - PrimeHealth Clinic</title>
+  <link rel="stylesheet" href="refund.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>PrimeHealth Clinic</h1>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="patient-dashboard.html">Patient Dashboard</a></li>
+        <li><a href="home.html">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Refund</h2>
+    <p>Submit a refund request for a canceled or eligible payment.</p>
+
+    <section class="refund-card" aria-label="Refund Form">
+      <h3>Refund Request</h3>
+      <form action="refund.html" method="post">
+        <p>
+          <label for="payment_id">Payment ID</label>
+          <input type="number" id="payment_id" name="payment_id" required>
+        </p>
+        <p>
+          <label for="appt_id">Appointment ID</label>
+          <input type="number" id="appt_id" name="appt_id" required>
+        </p>
+        <p>
+          <label for="amount">Refund Amount</label>
+          <input type="number" id="amount" name="amount" required>
+        </p>
+        <p>
+          <label for="reason">Reason</label>
+          <input type="text" id="reason" name="reason">
+        </p>
+        <p><button type="submit">Request Refund</button></p>
+      </form>
+    </section>
+
+    <div class="back-action">
+      <a href="cancel-appointment.html">Back to Cancel Appointment</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>PrimeHealth Clinic &copy; 2026 — Clinic Appointment Booking System</p>
+  </footer>
+</body>
+</html>

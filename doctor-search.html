@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search Doctor - PrimeHealth Clinic</title>
+  <link rel="stylesheet" href="doctor-search.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>PrimeHealth Clinic</h1>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="home.html">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Search Doctor</h2>
+    <p>Find doctors by name or specialization.</p>
+
+    <form action="doctor-search.html" method="get">
+      <p>
+        <label for="doctor_name">Doctor Name</label>
+        <input type="text" id="doctor_name" name="doctor_name">
+      </p>
+      <p>
+        <label for="specialization">Specialization</label>
+        <input type="text" id="specialization" name="specialization">
+      </p>
+      <p><button type="submit">Search Doctor</button></p>
+    </form>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Doctor Name</th>
+          <th>Specialization</th>
+          <th>Qualification</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Dr. Omar Khaled</td>
+          <td>Cardiology</td>
+          <td>MD, Consultant Cardiologist</td>
+        </tr>
+        <tr>
+          <td>Dr. Body Ekramy</td>
+          <td>Dermatology</td>
+          <td>MSc, Dermatology Specialist</td>
+        </tr>
+        <tr>
+          <td>Dr. Omar Emaad</td>
+          <td>Orthopedics</td>
+          <td>MD, Orthopedic Surgeon</td>
+        </tr>
+         <tr>
+          <td>Dr. Adel Hassan</td>
+          <td>Pediatrics</td>
+          <td>MD, Consultant Pediatrics</td>
+        </tr>
+         <tr>
+          <td>Dr. Youssef Rasmy</td>
+          <td>Neurolog</td>
+          <td>MD, Consultant Neurologist</td>
+        </tr>
+         <tr>
+          <td>Dr. Nada</td>
+          <td>Ophthalmology</td>
+          <td>Ophthalmology Specialist</td>
+        </tr>
+         <tr>
+          <td>Dr. Jana Yasser</td>
+          <td>Dentistry</td>
+          <td>BDS, Cosmetic Dentistry Specialist</td>
+        </tr>
+         <tr>
+          <td>Dr. Jana Ahmed</td>
+          <td>Otolaryngology</td>
+          <td>MD, ENT Consultant</td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+
+  <footer>
+    <p>PrimeHealth Clinic &copy; 2026 — Clinic Appointment Booking System</p>
+  </footer>
+</body>
+</html>

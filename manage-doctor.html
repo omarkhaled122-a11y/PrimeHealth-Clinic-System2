@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Doctor Information - PrimeHealth Clinic</title>
+  <link rel="stylesheet" href="manage-doctor.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>PrimeHealth Clinic</h1>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="home.html">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Manage Doctor Information</h2>
+    <p>Add or update doctor profiles, specializations, and qualifications.</p>
+
+    <section class="doctor-info-card" aria-label="Doctor Information Form">
+      <h3>Doctor Profile Details</h3>
+      <form action="manage-doctor.html" method="post">
+        <p>
+          <label for="dr_name">Doctor Name</label>
+          <input type="text" id="dr_name" name="dr_name" required>
+        </p>
+        <p>
+          <label for="dr_specialty">Specialization</label>
+          <input type="text" id="dr_specialty" name="dr_specialty" required>
+        </p>
+        <p>
+          <label for="dr_qualification">Qualification</label>
+          <input type="text" id="dr_qualification" name="dr_qualification" required>
+        </p>
+        <p><button type="submit">Save Doctor Info</button></p>
+      </form>
+    </section>
+
+    <section class="table-section" aria-label="Doctors Directory">
+      <h3>Doctors Information</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Doctor ID</th>
+            <th>Doctor Name</th>
+            <th>Specialization</th>
+            <th>Qualification</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>101</td>
+            <td>Dr. Ahmed Mansour</td>
+            <td>Cardiology</td>
+            <td>MD, Consultant</td>
+          </tr>
+          <tr>
+            <td>102</td>
+            <td>Dr. Mona Hassan</td>
+            <td>Dermatology</td>
+            <td>MSc, Specialist</td>
+          </tr>
+          <tr>
+            <td>103</td>
+            <td>Dr. Karim Samir</td>
+            <td>Pediatrics</td>
+            <td>MD, Consultant</td>
+          </tr>
+          <tr>
+            <td>104</td>
+            <td>Dr. Salma Nabil</td>
+            <td>Orthopedics</td>
+            <td>MSc, Specialist</td>
+          </tr>
+          <tr>
+            <td>105</td>
+            <td>Dr. Tarek Adel</td>
+            <td>Internal Medicine</td>
+            <td>MD, Consultant</td>
+          </tr>
+          <tr>
+            <td>106</td>
+            <td>Dr. Huda Ibrahim</td>
+            <td>ENT</td>
+            <td>MSc, Specialist</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>PrimeHealth Clinic &copy; 2026 — Clinic Appointment Booking System</p>
+  </footer>
+</body>
+</html>
